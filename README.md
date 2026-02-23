@@ -29,13 +29,41 @@ To ensure fairness and track your progress, this hackathon features a strict two
 *Please overwrite the information below with your actual project details before the final evaluation.*
 
 ### Team Name: 
-[Enter your team name]
+Powerhouse
 
 ### Project Name:
-[Enter your project name]
+Scoutly
 
 ### Project Description:
-[Write a brief 1-2 paragraph description of what your project does, the problem it solves, and the technologies used.]
+Scoutly is a gamified tourism and exploration platform that encourages people to discover and document hidden places in their city or around the world. Users can upload a photo of a location, automatically capture its GPS coordinates, and claim themselves as the discoverer. Each discovery is pinned on a live interactive map, creating a community-driven exploration network that promotes outdoor activity, local tourism, and physical movement.
+
+The platform solves the problem of tourism being concentrated only in popular, overcrowded locations while many unique local spots remain unnoticed. By adding recognition and a discovery-claim system, it motivates users to explore beyond mainstream destinations. The application is built using Next.js for the frontend, Firebase Authentication for user login, Firestore for storing discoveries, Firebase Storage for images, and Google Maps or Leaflet for the interactive map interface.
 
 ### Setup & Installation Instructions:
-[Provide clear, step-by-step instructions on how the judges can run your project locally. Include any commands needed to install dependencies and start the application.]
+1. Clone the repository:
+
+git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
+cd your-repo-name
+
+2. Install dependencies:
+
+npm install
+
+3. Create a .env.local file in the root directory and add the following Firebase environment variables:
+
+NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_auth_domain
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_storage_bucket
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
+
+4. Start the development server:
+
+npm run dev
+
+5. Open the application in a browser:
+
+[http://localhost:3000](http://localhost:3000)
+
+Make sure Firebase Authentication (Google Sign-In), Firestore, and Storage are enabled in the Firebase Console before running the project.
